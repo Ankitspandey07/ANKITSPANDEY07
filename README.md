@@ -13,7 +13,7 @@ You can click the Preview link to take a look at your changes.
 
 - 🔭 I’m currently working in Paytm as Appsec Security Engineer
 
-- 🌱 I’m currently learning ** AI/ML, Cyber Security, Mobile Pentesting, iOS & Android Pentesting, Web Application Pentesting, API Pentesting, Source Code Review, SAST, DAST, Automation, Bug Bunty, Python, DBMS, SQL, C **
+- 🌱 I’m currently learning ** AI/ML, Cyber Security, Mobile Pentesting, iOS & Android Pentesting, Web Application Pentesting, API Pentesting, Source Code Review, SAST, DAST, Automation, Bug Bunty, Python, Javascript, PHP, Java, DBMS, SQL, C **
 
 - 📝 I regularly write Poem/Shyari on [https://www.instagram.com/thee_untoold_diary/](https://www.instagram.com/thee_untoold_diary/)
 
