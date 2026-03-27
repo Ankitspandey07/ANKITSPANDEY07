@@ -23,8 +23,15 @@ You can click the Preview link to take a look at your changes.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/ankits-pandey07/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ankitspandey" height="30" width="40" /></a>
-<a href="https://www.instagram.com/ankitspandey07/" target="_blank"><img align="center" src="https://w7.pngwing.com/pngs/462/874/png-transparent-instagram-logo-icon-instagram-icon-text-logo-sticker-thumbnail.png" alt="@ankitspandey07" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/ankits-pandey07/">
+  <img src="https://img.shields.io/badge/LinkedIn-ankitspandey-blue?style=for-the-badge&logo=linkedin">
+</a>
+<a href="https://www.instagram.com/ankitspandey07/">
+  <img src="https://img.shields.io/badge/Instagram-@ankitspandey07-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+<a href="https://ankits-pandey07.medium.com/">
+  <img src="https://img.shields.io/badge/Medium-Blog-000000?style=for-the-badge&logo=medium&logoColor=white">
+</a>
 </p>
 
 <h3 align="left">Portifolio Website:</h3>
