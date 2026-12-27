@@ -6,16 +6,14 @@ You can click the Preview link to take a look at your changes.
 <p align="center"><img src="https://aitsrajampet.ac.in/images/artificial-intelligence.jpg" alt="Bt">
 
 <h1 align="center">Hi 👋, I'm Ankit Pandey</h1>
-<h3 align="center">- 🔭 Appsec Security Engineer</h3>
+<h3 align="center">- 🔭Security Engineer II - Product, AI/LLM </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ANKITSPANDEY&label=Profile%20views&color=0e75b6&style=flat&theme=darcula" alt="ankitspandey" /> </p>
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
-- 🔭 I’m currently working in Paytm as Appsec Security Engineer
+- 🔭 I’m currently working in Kotak Mahindra Bank as Security Engineer II - Product, AI/LLM.
 
-- 🌱 I’m currently learning ** AI/ML, Cyber Security, Mobile Pentesting, iOS & Android Pentesting, Web Application Pentesting, API Pentesting, Source Code Review, SAST, DAST, Automation, Bug Bunty, Python, Javascript, PHP, Java, DBMS, SQL, C **
-
-- 📝 I regularly write Poem/Shyari on [https://www.instagram.com/thee_untoold_diary/](https://www.instagram.com/thee_untoold_diary/)
+- 🌱 I’m currently learning ** AI/ML, MCP, Cyber Security, Mobile Pentesting, iOS & Android Pentesting, Web Application Pentesting, API Pentesting, Source Code Review, SAST, DAST, Automation, Bug Bunty, Python, Javascript, PHP, Java, DBMS, SQL, C **
 
 - 💬 Ask me about **Securing your world.**
 
